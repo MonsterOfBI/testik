@@ -1,4 +1,10 @@
+![Обложка проекта «testik»](portfolio-media/cover.webp)
+
 # testik
+
+[Портфолио](https://github.com/MonsterOfBI) · [Каталог тестов в коде](src/content/tests/) · [Открыть демо](https://testik-gray.vercel.app)
+
+**Двуязычный сайт тестов и когнитивных мини-игр с визуальными результатами.**
 
 Bilingual (RU/EN) site with scientific and fun psychological tests: personality (Big Five, temperament, HEXACO…),
 cognitive tests and mini-games (IQ, reaction time, Stroop, memory, n-back), mental-health screeners, relationships,
