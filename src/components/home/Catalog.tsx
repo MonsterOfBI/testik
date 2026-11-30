@@ -60,7 +60,7 @@ export function Catalog({ lang, dict, tests }: { lang: Locale; dict: Dict; tests
       </div>
 
       <LayoutGroup id="cats">
-        <div className="-mx-5 mt-5 flex gap-1.5 overflow-x-auto px-5 pb-2" role="tablist">
+        <div className="-mx-5 mt-5 flex gap-1.5 overflow-x-auto px-5 pb-2 scrollbar-none [&::-webkit-scrollbar]:hidden" role="tablist">
           {CATS.map((c) => {
             const active = cat === c;
             return (
