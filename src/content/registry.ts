@@ -4,6 +4,7 @@ import type { Category, TestDef, TestMeta } from "@/lib/types";
 export const CATEGORY_ORDER: Category[] = [
   "personality",
   "cognitive",
+  "languages",
   "mental-health",
   "wellbeing",
   "relationships",
@@ -13,7 +14,7 @@ export const CATEGORY_ORDER: Category[] = [
 
 /** Curated catalog order: a mix of big scientific tests and fun ones near the top */
 const ORDER = [
-  "big-five", "iq", "spirit-animal", "temperament", "jungian-types", "dessert", "anxiety-gad7",
+  "big-five", "iq", "english-placement", "spirit-animal", "temperament", "jungian-types", "dessert", "anxiety-gad7",
   "attachment-style", "reaction-time", "emotional-intelligence", "element", "career-riasec",
   "depression-phq9", "city", "chronotype", "dark-triad", "brainrot-meme-energy", "love-languages",
   "stroop", "burnout-cbi", "archetype", "hexaco", "working-memory", "self-esteem", "dog-breed",

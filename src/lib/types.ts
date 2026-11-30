@@ -4,6 +4,7 @@ export type L = { ru: string; en: string };
 export type Category =
   | "personality"
   | "cognitive"
+  | "languages"
   | "mental-health"
   | "wellbeing"
   | "relationships"
@@ -56,6 +57,9 @@ export interface Question {
   dimension?: string;
   reverse?: boolean;
   options?: Option[];
+  language?: Locale;
+  passage?: string;
+  audio?: { src: string; transcript: string };
   explanation?: L;
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   visual?: any;
@@ -84,11 +88,21 @@ export interface Source {
   doi?: string;
 }
 
+export interface Placement {
+  /** Difficulty dimensions ordered from the foundation level to the ceiling. */
+  levels: string[];
+  targetMinimum: number;
+  foundationMinimum: number;
+  minimumFoundationAnswers: number;
+  belowRange: string;
+  insufficient: string;
+}
+
 export interface TestDef {
   id: string;
   category: Category;
   kind: "likert" | "choice" | "cognitive" | "game";
-  seriousness: "scientific" | "screening" | "fun";
+  seriousness: "scientific" | "screening" | "educational" | "fun";
   title: L;
   tagline: L;
   description: L;
@@ -105,6 +119,7 @@ export interface TestDef {
   likert?: { anchors: L[]; values: number[] };
   dimensions: Dimension[];
   questions: Question[];
+  placement?: Placement;
   outcomes?: Outcome[];
   scoringNotes: L;
   resultIntro?: L;

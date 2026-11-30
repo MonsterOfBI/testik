@@ -1,0 +1,2659 @@
+{
+  "id": "english-placement",
+  "category": "languages",
+  "kind": "cognitive",
+  "seriousness": "educational",
+  "title": {
+    "ru": "Уровень английского",
+    "en": "English Level Test"
+  },
+  "tagline": {
+    "ru": "Оценка по шкале CEFR от A1 до C2",
+    "en": "CEFR placement from A1 to C2"
+  },
+  "description": {
+    "ru": "Пройдите задания по грамматике, лексике, чтению и аудированию. Получите ориентир по шкале CEFR, баллы по каждому навыку и разбор ответов.",
+    "en": "Try grammar, vocabulary, reading and listening tasks. Get a CEFR estimate, scores by skill and explanations for every answer."
+  },
+  "emoji": "📚",
+  "durationMin": 30,
+  "popularity": 100,
+  "tags": [
+    {
+      "ru": "английский",
+      "en": "English"
+    },
+    {
+      "ru": "CEFR",
+      "en": "CEFR"
+    },
+    {
+      "ru": "A1 A2 B1 B2 C1 C2",
+      "en": "A1 A2 B1 B2 C1 C2"
+    },
+    {
+      "ru": "аудирование",
+      "en": "listening"
+    }
+  ],
+  "instructions": {
+    "ru": "Выберите один ответ в каждом задании. Для аудирования включите звук. Запись можно прослушать дважды. Отвечайте без словаря и переводчика. Если не знаете ответа, пропустите вопрос. Таймера нет.",
+    "en": "Choose one answer per question. Turn on sound for the listening tasks. You may play each recording twice. Work without a dictionary or translator. Skip a question if you do not know the answer. There is no timer."
+  },
+  "disclaimer": {
+    "ru": "Результат ориентировочный. Тест не оценивался на выборке учащихся. Письмо и устная речь не проверяются.",
+    "en": "The result is an estimate. This test has not been calibrated on a learner sample. It does not assess writing or speaking."
+  },
+  "methodology": {
+    "ru": "### Что проверяется\n48 авторских заданий возрастающей сложности. В каждом блоке по два задания на грамматику, лексику, чтение и аудирование. Вопросы в парах на понимание относятся к общему тексту или аудиозаписи. В простых блоках важны явные детали бытовых сообщений. В сложных — выводы из контекста, позиция автора и смысловые оттенки.\n\n### Как подбирались задания\nТемы грамматики и типы лексических заданий опираются на серии Grammar in Use и English Vocabulary in Use. Уровни сложности текстов и записей соотнесены с описаниями навыков в CEFR Companion Volume. Тексты, сценарии и варианты ответов написаны специально для Testik. Для фонограмм использованы несколько синтезированных голосов Piper, модель LibriTTS-R. Текст записи доступен в разборе.\n\n### Как понимать оценку\nУровни сложности и пороги заданы редакционно. Оценка пригодна как ориентир для выбора учебных материалов. Для подтверждения уровня нужны отдельно проверенные письмо и устная речь.",
+    "en": "### What it measures\nThere are 48 original items of increasing difficulty. Each block contains two items each for grammar, vocabulary, reading and listening. Each pair of comprehension questions refers to one passage or recording. Early blocks focus on explicit details in everyday messages. Later ones test inference, stance and nuances of meaning.\n\n### How the tasks were designed\nGrammar topics and vocabulary task types draw on Grammar in Use and English Vocabulary in Use. Passage and recording difficulty was mapped to the CEFR Companion Volume’s skill descriptors. The passages, scripts and options were written for Testik. Audio uses several synthetic Piper voices from the LibriTTS-R model. A transcript appears in the review.\n\n### How to interpret the estimate\nDifficulty levels and thresholds are editorial judgements. Use the estimate as a guide to choosing study material. Confirming a level also requires separately assessed speaking and writing."
+  },
+  "sources": [
+    {
+      "citation": "Council of Europe (2020). Common European Framework of Reference for Languages: Learning, Teaching, Assessment. Companion Volume.",
+      "url": "https://www.coe.int/en/web/education/-/common-european-framework-of-reference-for-languages-learning-teaching-assessment-14"
+    },
+    {
+      "citation": "Murphy, R. Essential Grammar in Use (4th ed.). Cambridge University Press.",
+      "url": "https://shop.cambridge.org/english/product/2700140114"
+    },
+    {
+      "citation": "Murphy, R. English Grammar in Use (5th ed.). Cambridge University Press.",
+      "url": "https://shop.cambridge.org/english/product/2700199289"
+    },
+    {
+      "citation": "Hewings, M. Advanced Grammar in Use (4th ed.). Cambridge University Press.",
+      "url": "https://shop.cambridge.org/english/product/2700216595"
+    },
+    {
+      "citation": "McCarthy, M., O’Dell, F., & Redman, S. English Vocabulary in Use series. Cambridge University Press.",
+      "url": "https://www.cambridge.es/en/catalogue/grammar-vocabulary-and-pronunciation/vocabulary/english-vocabulary-in-use"
+    },
+    {
+      "citation": "Piper LibriTTS-R voice model. LibriTTS-R dataset by Koizumi et al. (CC BY 4.0).",
+      "url": "https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/libritts_r/medium/MODEL_CARD"
+    }
+  ],
+  "license": "Original Testik items, passages and recordings. The synthetic recordings use the Piper LibriTTS-R voice model. Cambridge titles and CEFR descriptors are cited as references.",
+  "resultIntro": {
+    "ru": "Ориентировочная оценка по шкале CEFR",
+    "en": "Estimated CEFR level"
+  },
+  "placement": {
+    "levels": [
+      "a1",
+      "a2",
+      "b1",
+      "b2",
+      "c1",
+      "c2"
+    ],
+    "targetMinimum": 6,
+    "foundationMinimum": 5,
+    "minimumFoundationAnswers": 6,
+    "belowRange": "below-a1",
+    "insufficient": "insufficient"
+  },
+  "dimensions": [
+    {
+      "id": "grammar",
+      "name": {
+        "ru": "Грамматика",
+        "en": "Grammar"
+      },
+      "description": {
+        "ru": "Формы, конструкции и связь между частями предложения.",
+        "en": "Forms, structures and relationships between clauses."
+      },
+      "lowLabel": {
+        "ru": "0 из 12",
+        "en": "0 of 12"
+      },
+      "highLabel": {
+        "ru": "12 из 12",
+        "en": "12 of 12"
+      },
+      "color": "#c4b2ff",
+      "scoring": "sum",
+      "min": 0,
+      "max": 12,
+      "bands": []
+    },
+    {
+      "id": "vocabulary",
+      "name": {
+        "ru": "Лексика",
+        "en": "Vocabulary"
+      },
+      "description": {
+        "ru": "Значения слов, устойчивые сочетания и оттенки смысла.",
+        "en": "Word meaning, collocations and shades of meaning."
+      },
+      "lowLabel": {
+        "ru": "0 из 12",
+        "en": "0 of 12"
+      },
+      "highLabel": {
+        "ru": "12 из 12",
+        "en": "12 of 12"
+      },
+      "color": "#ffb3cc",
+      "scoring": "sum",
+      "min": 0,
+      "max": 12,
+      "bands": []
+    },
+    {
+      "id": "reading",
+      "name": {
+        "ru": "Чтение",
+        "en": "Reading"
+      },
+      "description": {
+        "ru": "Детали, основная мысль, выводы и позиция автора.",
+        "en": "Details, main ideas, inferences and the writer’s stance."
+      },
+      "lowLabel": {
+        "ru": "0 из 12",
+        "en": "0 of 12"
+      },
+      "highLabel": {
+        "ru": "12 из 12",
+        "en": "12 of 12"
+      },
+      "color": "#9fe6cb",
+      "scoring": "sum",
+      "min": 0,
+      "max": 12,
+      "bands": []
+    },
+    {
+      "id": "listening",
+      "name": {
+        "ru": "Аудирование",
+        "en": "Listening"
+      },
+      "description": {
+        "ru": "Детали, намерение говорящего и подразумеваемый смысл.",
+        "en": "Details, speaker intention and implied meaning."
+      },
+      "lowLabel": {
+        "ru": "0 из 12",
+        "en": "0 of 12"
+      },
+      "highLabel": {
+        "ru": "12 из 12",
+        "en": "12 of 12"
+      },
+      "color": "#a3c9ff",
+      "scoring": "sum",
+      "min": 0,
+      "max": 12,
+      "bands": []
+    },
+    {
+      "id": "a1",
+      "name": {
+        "ru": "A1",
+        "en": "A1"
+      },
+      "description": {
+        "ru": "Верные ответы в этом блоке.",
+        "en": "Correct answers in this block."
+      },
+      "lowLabel": {
+        "ru": "0 из 8",
+        "en": "0 of 8"
+      },
+      "highLabel": {
+        "ru": "8 из 8",
+        "en": "8 of 8"
+      },
+      "scoring": "sum",
+      "min": 0,
+      "max": 8,
+      "bands": []
+    },
+    {
+      "id": "a2",
+      "name": {
+        "ru": "A2",
+        "en": "A2"
+      },
+      "description": {
+        "ru": "Верные ответы в этом блоке.",
+        "en": "Correct answers in this block."
+      },
+      "lowLabel": {
+        "ru": "0 из 8",
+        "en": "0 of 8"
+      },
+      "highLabel": {
+        "ru": "8 из 8",
+        "en": "8 of 8"
+      },
+      "scoring": "sum",
+      "min": 0,
+      "max": 8,
+      "bands": []
+    },
+    {
+      "id": "b1",
+      "name": {
+        "ru": "B1",
+        "en": "B1"
+      },
+      "description": {
+        "ru": "Верные ответы в этом блоке.",
+        "en": "Correct answers in this block."
+      },
+      "lowLabel": {
+        "ru": "0 из 8",
+        "en": "0 of 8"
+      },
+      "highLabel": {
+        "ru": "8 из 8",
+        "en": "8 of 8"
+      },
+      "scoring": "sum",
+      "min": 0,
+      "max": 8,
+      "bands": []
+    },
+    {
+      "id": "b2",
+      "name": {
+        "ru": "B2",
+        "en": "B2"
+      },
+      "description": {
+        "ru": "Верные ответы в этом блоке.",
+        "en": "Correct answers in this block."
+      },
+      "lowLabel": {
+        "ru": "0 из 8",
+        "en": "0 of 8"
+      },
+      "highLabel": {
+        "ru": "8 из 8",
+        "en": "8 of 8"
+      },
+      "scoring": "sum",
+      "min": 0,
+      "max": 8,
+      "bands": []
+    },
+    {
+      "id": "c1",
+      "name": {
+        "ru": "C1",
+        "en": "C1"
+      },
+      "description": {
+        "ru": "Верные ответы в этом блоке.",
+        "en": "Correct answers in this block."
+      },
+      "lowLabel": {
+        "ru": "0 из 8",
+        "en": "0 of 8"
+      },
+      "highLabel": {
+        "ru": "8 из 8",
+        "en": "8 of 8"
+      },
+      "scoring": "sum",
+      "min": 0,
+      "max": 8,
+      "bands": []
+    },
+    {
+      "id": "c2",
+      "name": {
+        "ru": "C2",
+        "en": "C2"
+      },
+      "description": {
+        "ru": "Верные ответы в этом блоке.",
+        "en": "Correct answers in this block."
+      },
+      "lowLabel": {
+        "ru": "0 из 8",
+        "en": "0 of 8"
+      },
+      "highLabel": {
+        "ru": "8 из 8",
+        "en": "8 of 8"
+      },
+      "scoring": "sum",
+      "min": 0,
+      "max": 8,
+      "bands": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "a1-1",
+      "dimension": "a1",
+      "language": "en",
+      "text": {
+        "ru": "My sister ___ a nurse. She works at the city hospital.",
+        "en": "My sister ___ a nurse. She works at the city hospital."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "am",
+            "en": "am"
+          }
+        },
+        {
+          "text": {
+            "ru": "are",
+            "en": "are"
+          }
+        },
+        {
+          "text": {
+            "ru": "is",
+            "en": "is"
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "be",
+            "en": "be"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "С подлежащим my sister (she) в настоящем времени используется is.",
+        "en": "The subject my sister (she) takes is in the present tense."
+      }
+    },
+    {
+      "id": "a1-2",
+      "dimension": "a1",
+      "language": "en",
+      "text": {
+        "ru": "There ___ two apples in my bag.",
+        "en": "There ___ two apples in my bag."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "are",
+            "en": "are"
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "is",
+            "en": "is"
+          }
+        },
+        {
+          "text": {
+            "ru": "has",
+            "en": "has"
+          }
+        },
+        {
+          "text": {
+            "ru": "be",
+            "en": "be"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "После there с существительным во множественном числе two apples нужна форма are.",
+        "en": "The plural noun two apples calls for there are."
+      }
+    },
+    {
+      "id": "a1-3",
+      "dimension": "a1",
+      "language": "en",
+      "text": {
+        "ru": "I’m thirsty. Can I have a glass of ___?",
+        "en": "I’m thirsty. Can I have a glass of ___?"
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "bread",
+            "en": "bread"
+          }
+        },
+        {
+          "text": {
+            "ru": "rice",
+            "en": "rice"
+          }
+        },
+        {
+          "text": {
+            "ru": "cheese",
+            "en": "cheese"
+          }
+        },
+        {
+          "text": {
+            "ru": "water",
+            "en": "water"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Thirsty означает «хочу пить». В стакан можно налить воду (water).",
+        "en": "Thirsty means you want a drink. Water is the drink among these choices."
+      }
+    },
+    {
+      "id": "a1-4",
+      "dimension": "a1",
+      "language": "en",
+      "text": {
+        "ru": "It’s cold outside. Put on your ___ before you go.",
+        "en": "It’s cold outside. Put on your ___ before you go."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "clock",
+            "en": "clock"
+          }
+        },
+        {
+          "text": {
+            "ru": "coat",
+            "en": "coat"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "cup",
+            "en": "cup"
+          }
+        },
+        {
+          "text": {
+            "ru": "plate",
+            "en": "plate"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Put on означает «надеть». Coat — пальто или куртка.",
+        "en": "Put on means get dressed in something. A coat is something you wear outside."
+      }
+    },
+    {
+      "id": "a1-5",
+      "dimension": "a1",
+      "language": "en",
+      "text": {
+        "ru": "Where will Sam wait for Mia?",
+        "en": "Where will Sam wait for Mia?"
+      },
+      "passage": "To: Mia\n\nThe library is closed this morning. It opens at two today. I’ll wait for you at the café next to it at one thirty. Please bring the blue book.\n\nSam",
+      "options": [
+        {
+          "text": {
+            "ru": "In the library",
+            "en": "In the library"
+          }
+        },
+        {
+          "text": {
+            "ru": "At the bookshop",
+            "en": "At the bookshop"
+          }
+        },
+        {
+          "text": {
+            "ru": "At the café",
+            "en": "At the café"
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "At home",
+            "en": "At home"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "В письме Sam пишет, что будет ждать в кафе рядом с библиотекой.",
+        "en": "Sam says he will wait at the café next to the library."
+      }
+    },
+    {
+      "id": "a1-6",
+      "dimension": "a1",
+      "language": "en",
+      "text": {
+        "ru": "What time does the library open today?",
+        "en": "What time does the library open today?"
+      },
+      "passage": "To: Mia\n\nThe library is closed this morning. It opens at two today. I’ll wait for you at the café next to it at one thirty. Please bring the blue book.\n\nSam",
+      "options": [
+        {
+          "text": {
+            "ru": "At 1:00 p.m.",
+            "en": "At 1:00 p.m."
+          }
+        },
+        {
+          "text": {
+            "ru": "At 1:30 p.m.",
+            "en": "At 1:30 p.m."
+          }
+        },
+        {
+          "text": {
+            "ru": "At 12:00 p.m.",
+            "en": "At 12:00 p.m."
+          }
+        },
+        {
+          "text": {
+            "ru": "At 2:00 p.m.",
+            "en": "At 2:00 p.m."
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Библиотека открывается в два. В половине второго Sam ждёт Mia в кафе.",
+        "en": "The library opens at two. Sam is meeting Mia at one thirty."
+      }
+    },
+    {
+      "id": "a1-7",
+      "dimension": "a1",
+      "language": "en",
+      "text": {
+        "ru": "Where will Tom wait for Rosa?",
+        "en": "Where will Tom wait for Rosa?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/a1.mp3",
+        "transcript": "Hi, Rosa. It’s Tom. I’m at the station. The bus leaves at ten fifteen. I’ll wait by the ticket office. Please bring your umbrella. It’s raining here."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "By the ticket office",
+            "en": "By the ticket office"
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "On the bus",
+            "en": "On the bus"
+          }
+        },
+        {
+          "text": {
+            "ru": "Outside a café",
+            "en": "Outside a café"
+          }
+        },
+        {
+          "text": {
+            "ru": "At Rosa’s house",
+            "en": "At Rosa’s house"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Tom говорит, что будет ждать у билетной кассы (by the ticket office).",
+        "en": "Tom says he will wait by the ticket office."
+      }
+    },
+    {
+      "id": "a1-8",
+      "dimension": "a1",
+      "language": "en",
+      "text": {
+        "ru": "What does Tom ask Rosa to bring?",
+        "en": "What does Tom ask Rosa to bring?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/a1.mp3",
+        "transcript": "Hi, Rosa. It’s Tom. I’m at the station. The bus leaves at ten fifteen. I’ll wait by the ticket office. Please bring your umbrella. It’s raining here."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "A bus ticket",
+            "en": "A bus ticket"
+          }
+        },
+        {
+          "text": {
+            "ru": "An umbrella",
+            "en": "An umbrella"
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "A bag",
+            "en": "A bag"
+          }
+        },
+        {
+          "text": {
+            "ru": "A coat",
+            "en": "A coat"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Tom просит принести зонт (umbrella), потому что идёт дождь.",
+        "en": "Tom asks Rosa to bring an umbrella because it is raining."
+      }
+    },
+    {
+      "id": "a2-1",
+      "dimension": "a2",
+      "language": "en",
+      "text": {
+        "ru": "We ___ to the coast last Saturday and came back on Sunday.",
+        "en": "We ___ to the coast last Saturday and came back on Sunday."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "go",
+            "en": "go"
+          }
+        },
+        {
+          "text": {
+            "ru": "were go",
+            "en": "were go"
+          }
+        },
+        {
+          "text": {
+            "ru": "have gone",
+            "en": "have gone"
+          }
+        },
+        {
+          "text": {
+            "ru": "went",
+            "en": "went"
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Last Saturday указывает на завершённое прошлое. Went — форма Past Simple глагола go.",
+        "en": "Last Saturday is a finished past time. Went is the past simple of go."
+      }
+    },
+    {
+      "id": "a2-2",
+      "dimension": "a2",
+      "language": "en",
+      "text": {
+        "ru": "You ___ bring your own towel. The swimming pool doesn’t provide them.",
+        "en": "You ___ bring your own towel. The swimming pool doesn’t provide them."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "would",
+            "en": "would"
+          }
+        },
+        {
+          "text": {
+            "ru": "have to",
+            "en": "have to"
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "might",
+            "en": "might"
+          }
+        },
+        {
+          "text": {
+            "ru": "don’t have to",
+            "en": "don’t have to"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Have to выражает необходимость. Бассейн не выдаёт полотенца, поэтому нужно принести своё.",
+        "en": "Have to expresses necessity. You need your own towel because the pool does not provide any."
+      }
+    },
+    {
+      "id": "a2-3",
+      "dimension": "a2",
+      "language": "en",
+      "text": {
+        "ru": "Can I ___ your umbrella for the afternoon? I’ll give it back tonight.",
+        "en": "Can I ___ your umbrella for the afternoon? I’ll give it back tonight."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "borrow",
+            "en": "borrow"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "lend",
+            "en": "lend"
+          }
+        },
+        {
+          "text": {
+            "ru": "own",
+            "en": "own"
+          }
+        },
+        {
+          "text": {
+            "ru": "sell",
+            "en": "sell"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Borrow — взять на время, lend — дать на время. Здесь говорящий хочет взять зонт.",
+        "en": "Borrow means to take something temporarily. The speaker wants to take the umbrella and return it."
+      }
+    },
+    {
+      "id": "a2-4",
+      "dimension": "a2",
+      "language": "en",
+      "text": {
+        "ru": "I forgot my wallet, so I couldn’t ___ for lunch.",
+        "en": "I forgot my wallet, so I couldn’t ___ for lunch."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "spend",
+            "en": "spend"
+          }
+        },
+        {
+          "text": {
+            "ru": "cost",
+            "en": "cost"
+          }
+        },
+        {
+          "text": {
+            "ru": "pay",
+            "en": "pay"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "buy",
+            "en": "buy"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Pay for — оплатить что-либо. Buy употребляется с прямым дополнением без for.",
+        "en": "Pay for means give money for something. Buy takes a direct object without for."
+      }
+    },
+    {
+      "id": "a2-5",
+      "dimension": "a2",
+      "language": "en",
+      "text": {
+        "ru": "What has changed about the meeting point?",
+        "en": "What has changed about the meeting point?"
+      },
+      "passage": "Saturday bike ride\n\nWe usually meet at the sports centre, but it is closed this weekend. Meet outside the train station at 9:15 instead. The ride is free. If you need to rent a bike, phone the shop by Friday evening. Bring a drink. We will stop at a bakery, where you can buy lunch.",
+      "options": [
+        {
+          "text": {
+            "ru": "It is now outside the train station.",
+            "en": "It is now outside the train station."
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "It is now inside the sports centre.",
+            "en": "It is now inside the sports centre."
+          }
+        },
+        {
+          "text": {
+            "ru": "It is now at the bike shop.",
+            "en": "It is now at the bike shop."
+          }
+        },
+        {
+          "text": {
+            "ru": "It is now beside the bakery.",
+            "en": "It is now beside the bakery."
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Обычно участники встречаются у спортцентра, а на этот раз — у вокзала.",
+        "en": "The group normally meets at the sports centre but will meet outside the train station this time."
+      }
+    },
+    {
+      "id": "a2-6",
+      "dimension": "a2",
+      "language": "en",
+      "text": {
+        "ru": "What should you do if you need a bike?",
+        "en": "What should you do if you need a bike?"
+      },
+      "passage": "Saturday bike ride\n\nWe usually meet at the sports centre, but it is closed this weekend. Meet outside the train station at 9:15 instead. The ride is free. If you need to rent a bike, phone the shop by Friday evening. Bring a drink. We will stop at a bakery, where you can buy lunch.",
+      "options": [
+        {
+          "text": {
+            "ru": "Pay for the ride at the station.",
+            "en": "Pay for the ride at the station."
+          }
+        },
+        {
+          "text": {
+            "ru": "Call the shop on Saturday morning.",
+            "en": "Call the shop on Saturday morning."
+          }
+        },
+        {
+          "text": {
+            "ru": "Ask at the bakery during lunch.",
+            "en": "Ask at the bakery during lunch."
+          }
+        },
+        {
+          "text": {
+            "ru": "Call the shop no later than Friday evening.",
+            "en": "Call the shop no later than Friday evening."
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "By Friday evening означает «не позднее вечера пятницы».",
+        "en": "By Friday evening means no later than Friday evening."
+      }
+    },
+    {
+      "id": "a2-7",
+      "dimension": "a2",
+      "language": "en",
+      "text": {
+        "ru": "Why does this week’s class start at a different time?",
+        "en": "Why does this week’s class start at a different time?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/a2.mp3",
+        "transcript": "Hi, Ben. The cooking class is still on Wednesday, but it starts at half past six this week because the teacher has a meeting. We’ll use the small kitchen downstairs. You don’t need to bring any food. Last time I forgot something to write with, so I’m taking two pens. See you there!"
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "The downstairs kitchen is busy.",
+            "en": "The downstairs kitchen is busy."
+          }
+        },
+        {
+          "text": {
+            "ru": "Ben asked to come later.",
+            "en": "Ben asked to come later."
+          }
+        },
+        {
+          "text": {
+            "ru": "The teacher has a meeting.",
+            "en": "The teacher has a meeting."
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "The shop closes late.",
+            "en": "The shop closes late."
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Причина нового времени — встреча преподавателя. День занятия остаётся прежним.",
+        "en": "The teacher has a meeting. The class is still on the same day."
+      }
+    },
+    {
+      "id": "a2-8",
+      "dimension": "a2",
+      "language": "en",
+      "text": {
+        "ru": "Where will the class take place?",
+        "en": "Where will the class take place?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/a2.mp3",
+        "transcript": "Hi, Ben. The cooking class is still on Wednesday, but it starts at half past six this week because the teacher has a meeting. We’ll use the small kitchen downstairs. You don’t need to bring any food. Last time I forgot something to write with, so I’m taking two pens. See you there!"
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "In the large kitchen upstairs",
+            "en": "In the large kitchen upstairs"
+          }
+        },
+        {
+          "text": {
+            "ru": "In the small kitchen downstairs",
+            "en": "In the small kitchen downstairs"
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "In the teacher’s office",
+            "en": "In the teacher’s office"
+          }
+        },
+        {
+          "text": {
+            "ru": "In the entrance hall",
+            "en": "In the entrance hall"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "В записи сказано: the small kitchen downstairs — маленькая кухня внизу.",
+        "en": "The speaker says they will use the small kitchen downstairs."
+      }
+    },
+    {
+      "id": "b1-1",
+      "dimension": "b1",
+      "language": "en",
+      "text": {
+        "ru": "I ___ in this flat since I moved to Leeds in 2021.",
+        "en": "I ___ in this flat since I moved to Leeds in 2021."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "live",
+            "en": "live"
+          }
+        },
+        {
+          "text": {
+            "ru": "lived",
+            "en": "lived"
+          }
+        },
+        {
+          "text": {
+            "ru": "am living",
+            "en": "am living"
+          }
+        },
+        {
+          "text": {
+            "ru": "have lived",
+            "en": "have lived"
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Действие началось в прошлом и продолжается сейчас. Since с моментом начала требует Present Perfect в главной части.",
+        "en": "The situation started in the past and continues now. Since introduces the starting point, so the main clause uses the present perfect."
+      }
+    },
+    {
+      "id": "b1-2",
+      "dimension": "b1",
+      "language": "en",
+      "text": {
+        "ru": "If I ___ more free time, I would learn to play the piano.",
+        "en": "If I ___ more free time, I would learn to play the piano."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "will have",
+            "en": "will have"
+          }
+        },
+        {
+          "text": {
+            "ru": "had",
+            "en": "had"
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "have",
+            "en": "have"
+          }
+        },
+        {
+          "text": {
+            "ru": "would have",
+            "en": "would have"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Это гипотетическая ситуация в настоящем. Во втором условном предложении используется if + Past Simple и would + глагол.",
+        "en": "This is a hypothetical present situation. The second conditional uses if + past simple and would + verb."
+      }
+    },
+    {
+      "id": "b1-3",
+      "dimension": "b1",
+      "language": "en",
+      "text": {
+        "ru": "The football match was ___ until next Sunday because the pitch was flooded.",
+        "en": "The football match was ___ until next Sunday because the pitch was flooded."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "taken after",
+            "en": "taken after"
+          }
+        },
+        {
+          "text": {
+            "ru": "put out",
+            "en": "put out"
+          }
+        },
+        {
+          "text": {
+            "ru": "put off",
+            "en": "put off"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "made up",
+            "en": "made up"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Put off означает «отложить». Матч перенесли на следующее воскресенье.",
+        "en": "Put off means postpone. The match was moved to the following Sunday."
+      }
+    },
+    {
+      "id": "b1-4",
+      "dimension": "b1",
+      "language": "en",
+      "text": {
+        "ru": "My alarm didn’t go off, but I still ___ to catch the last bus to work.",
+        "en": "My alarm didn’t go off, but I still ___ to catch the last bus to work."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "managed",
+            "en": "managed"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "succeeded",
+            "en": "succeeded"
+          }
+        },
+        {
+          "text": {
+            "ru": "achieved",
+            "en": "achieved"
+          }
+        },
+        {
+          "text": {
+            "ru": "afforded",
+            "en": "afforded"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Manage to do something — суметь сделать что-либо. Succeed в таком смысле обычно употребляется с in + -ing.",
+        "en": "Manage to do something means succeed in doing it. Succeed usually takes in + -ing in this sense."
+      }
+    },
+    {
+      "id": "b1-5",
+      "dimension": "b1",
+      "language": "en",
+      "text": {
+        "ru": "What surprised the writer about working from home on Fridays?",
+        "en": "What surprised the writer about working from home on Fridays?"
+      },
+      "passage": "When our office let us choose which days to work from home, I picked Fridays. I thought I would get through more work without people dropping by my desk. That part was true, but I also used to finish the week by visiting the market near the office with a colleague. Working from home made me realise how much I looked forward to that small routine. I’ve switched to Tuesdays now. I get a quiet day when I need it most, and the end of the week feels like mine again.",
+      "options": [
+        {
+          "text": {
+            "ru": "It made the office quieter on Fridays.",
+            "en": "It made the office quieter on Fridays."
+          }
+        },
+        {
+          "text": {
+            "ru": "The writer missed a regular social activity.",
+            "en": "The writer missed a regular social activity."
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "The writer found it impossible to finish work.",
+            "en": "The writer found it impossible to finish work."
+          }
+        },
+        {
+          "text": {
+            "ru": "The market was busier than expected.",
+            "en": "The market was busier than expected."
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Автор неожиданно понял, как ему не хватает привычных походов на рынок с коллегой.",
+        "en": "The writer realised how much they missed their regular market visits with a colleague."
+      }
+    },
+    {
+      "id": "b1-6",
+      "dimension": "b1",
+      "language": "en",
+      "text": {
+        "ru": "Why does the writer now work from home on Tuesdays?",
+        "en": "Why does the writer now work from home on Tuesdays?"
+      },
+      "passage": "When our office let us choose which days to work from home, I picked Fridays. I thought I would get through more work without people dropping by my desk. That part was true, but I also used to finish the week by visiting the market near the office with a colleague. Working from home made me realise how much I looked forward to that small routine. I’ve switched to Tuesdays now. I get a quiet day when I need it most, and the end of the week feels like mine again.",
+      "options": [
+        {
+          "text": {
+            "ru": "The company changed its rules.",
+            "en": "The company changed its rules."
+          }
+        },
+        {
+          "text": {
+            "ru": "The colleague stopped visiting the market.",
+            "en": "The colleague stopped visiting the market."
+          }
+        },
+        {
+          "text": {
+            "ru": "Fridays at home were noisier than expected.",
+            "en": "Fridays at home were noisier than expected."
+          }
+        },
+        {
+          "text": {
+            "ru": "Tuesdays give the writer quiet time while keeping Fridays free for the routine.",
+            "en": "Tuesdays give the writer quiet time while keeping Fridays free for the routine."
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Вторник даёт автору тишину, когда она особенно нужна, а в пятницу можно сохранить любимый ритуал.",
+        "en": "Tuesdays provide quiet when it is most useful and let the writer keep the Friday routine."
+      }
+    },
+    {
+      "id": "b1-7",
+      "dimension": "b1",
+      "language": "en",
+      "text": {
+        "ru": "What does the speaker now do when someone brings in a broken lamp?",
+        "en": "What does the speaker now do when someone brings in a broken lamp?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/b1.mp3",
+        "transcript": "When I joined the repair café, I thought I’d spend most Saturdays fixing things myself. The organiser asked me to do something different. Instead of taking a broken lamp away and handing it back repaired, I sit with its owner and talk through what I’m doing. It takes longer, and we get through fewer lamps. But last month a woman came back with a radio she had fixed on her own. I think that tells us more than the number of items on our list."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "Works on it with the owner and explains what happens",
+            "en": "Works on it with the owner and explains what happens"
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "Fixes it in a separate room while the owner waits",
+            "en": "Fixes it in a separate room while the owner waits"
+          }
+        },
+        {
+          "text": {
+            "ru": "Asks the owner to return with a radio",
+            "en": "Asks the owner to return with a radio"
+          }
+        },
+        {
+          "text": {
+            "ru": "Adds it to a list and takes it home",
+            "en": "Adds it to a list and takes it home"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Фраза talk through what I’m doing означает, что мастер объясняет свои действия владельцу во время ремонта.",
+        "en": "The speaker sits with the owner and talks through the repair."
+      }
+    },
+    {
+      "id": "b1-8",
+      "dimension": "b1",
+      "language": "en",
+      "text": {
+        "ru": "Why does the speaker mention the woman who returned with a radio?",
+        "en": "Why does the speaker mention the woman who returned with a radio?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/b1.mp3",
+        "transcript": "When I joined the repair café, I thought I’d spend most Saturdays fixing things myself. The organiser asked me to do something different. Instead of taking a broken lamp away and handing it back repaired, I sit with its owner and talk through what I’m doing. It takes longer, and we get through fewer lamps. But last month a woman came back with a radio she had fixed on her own. I think that tells us more than the number of items on our list."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "To explain how the café counts finished repairs",
+            "en": "To explain how the café counts finished repairs"
+          }
+        },
+        {
+          "text": {
+            "ru": "To suggest adding a new service at the café",
+            "en": "To suggest adding a new service at the café"
+          }
+        },
+        {
+          "text": {
+            "ru": "To show that visitors can learn to repair things themselves",
+            "en": "To show that visitors can learn to repair things themselves"
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "To show that radios are quicker to fix than lamps",
+            "en": "To show that radios are quicker to fix than lamps"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Женщина починила радио самостоятельно. Это пример навыка, которому помогает научиться такой ремонт.",
+        "en": "She had fixed the radio on her own. Her experience shows what visitors can learn from the café."
+      }
+    },
+    {
+      "id": "b2-1",
+      "dimension": "b2",
+      "language": "en",
+      "text": {
+        "ru": "If I had taken that job abroad, I ___ in Lisbon now.",
+        "en": "If I had taken that job abroad, I ___ in Lisbon now."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "would be living",
+            "en": "would be living"
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "would have lived",
+            "en": "would have lived"
+          }
+        },
+        {
+          "text": {
+            "ru": "had lived",
+            "en": "had lived"
+          }
+        },
+        {
+          "text": {
+            "ru": "will have lived",
+            "en": "will have lived"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Здесь прошлое решение влияет на воображаемую ситуацию сейчас. Нужна форма would be living.",
+        "en": "A hypothetical past decision has an imagined present consequence. Would be living places that consequence in the present."
+      }
+    },
+    {
+      "id": "b2-2",
+      "dimension": "b2",
+      "language": "en",
+      "text": {
+        "ru": "She ___ my email yesterday. I only sent it this morning.",
+        "en": "She ___ my email yesterday. I only sent it this morning."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "might have read",
+            "en": "might have read"
+          }
+        },
+        {
+          "text": {
+            "ru": "must have read",
+            "en": "must have read"
+          }
+        },
+        {
+          "text": {
+            "ru": "should have read",
+            "en": "should have read"
+          }
+        },
+        {
+          "text": {
+            "ru": "can’t have read",
+            "en": "can’t have read"
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Can’t have read выражает уверенность, что действие в прошлом невозможно. Письмо отправили только сегодня.",
+        "en": "Can’t have read expresses a strong negative deduction about the past. The email was only sent today."
+      }
+    },
+    {
+      "id": "b2-3",
+      "dimension": "b2",
+      "language": "en",
+      "text": {
+        "ru": "The two negotiators had to ___ a compromise before either side would sign.",
+        "en": "The two negotiators had to ___ a compromise before either side would sign."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "fetch",
+            "en": "fetch"
+          }
+        },
+        {
+          "text": {
+            "ru": "reach",
+            "en": "reach"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "hold",
+            "en": "hold"
+          }
+        },
+        {
+          "text": {
+            "ru": "draw",
+            "en": "draw"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Устойчивое сочетание reach a compromise означает «достичь компромисса».",
+        "en": "Reach a compromise is the standard collocation for coming to a mutually acceptable agreement."
+      }
+    },
+    {
+      "id": "b2-4",
+      "dimension": "b2",
+      "language": "en",
+      "text": {
+        "ru": "The new bus lanes were introduced to ___ congestion during rush hour.",
+        "en": "The new bus lanes were introduced to ___ congestion during rush hour."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "resume",
+            "en": "resume"
+          }
+        },
+        {
+          "text": {
+            "ru": "restore",
+            "en": "restore"
+          }
+        },
+        {
+          "text": {
+            "ru": "ease",
+            "en": "ease"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "renew",
+            "en": "renew"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Ease congestion означает «уменьшить загруженность дорог».",
+        "en": "Ease congestion means reduce traffic congestion or make it less severe."
+      }
+    },
+    {
+      "id": "b2-5",
+      "dimension": "b2",
+      "language": "en",
+      "text": {
+        "ru": "Why did the council mow borders and put up signs?",
+        "en": "Why did the council mow borders and put up signs?"
+      },
+      "passage": "The town council recently began leaving strips of grass uncut in three public parks. Its first report celebrated the rise in the number of butterfly species, but the figures told only part of the story. Some residents thought the longer grass meant the council had stopped caring for the parks. Others stayed away from paths they previously used, especially after rain. Instead of cutting everything back, staff mowed clear borders around the longer grass and put up signs explaining the experiment. Complaints fell. The council now plans to test whether those changes also help people feel comfortable returning. Counting complaints, it says, cannot reveal how many visitors simply decided not to come back.",
+      "options": [
+        {
+          "text": {
+            "ru": "To make the change look deliberate and easier to understand",
+            "en": "To make the change look deliberate and easier to understand"
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "To end the trial before the rainy season",
+            "en": "To end the trial before the rainy season"
+          }
+        },
+        {
+          "text": {
+            "ru": "To keep butterflies away from busy paths",
+            "en": "To keep butterflies away from busy paths"
+          }
+        },
+        {
+          "text": {
+            "ru": "To replace the long grass with a new kind of grass",
+            "en": "To replace the long grass with a new kind of grass"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Из текста следует, что кромки и таблички обозначили эксперимент и ответили на впечатление, что за парками перестали ухаживать.",
+        "en": "The borders and signs made the trial visible as a planned change rather than a sign of neglect."
+      }
+    },
+    {
+      "id": "b2-6",
+      "dimension": "b2",
+      "language": "en",
+      "text": {
+        "ru": "Why does the council want more evidence after complaints fell?",
+        "en": "Why does the council want more evidence after complaints fell?"
+      },
+      "passage": "The town council recently began leaving strips of grass uncut in three public parks. Its first report celebrated the rise in the number of butterfly species, but the figures told only part of the story. Some residents thought the longer grass meant the council had stopped caring for the parks. Others stayed away from paths they previously used, especially after rain. Instead of cutting everything back, staff mowed clear borders around the longer grass and put up signs explaining the experiment. Complaints fell. The council now plans to test whether those changes also help people feel comfortable returning. Counting complaints, it says, cannot reveal how many visitors simply decided not to come back.",
+      "options": [
+        {
+          "text": {
+            "ru": "It is unsure how many butterfly species were counted.",
+            "en": "It is unsure how many butterfly species were counted."
+          }
+        },
+        {
+          "text": {
+            "ru": "It cannot tell from complaints whether former visitors have returned.",
+            "en": "It cannot tell from complaints whether former visitors have returned."
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "It wants to find out who first suggested cutting all the grass.",
+            "en": "It wants to find out who first suggested cutting all the grass."
+          }
+        },
+        {
+          "text": {
+            "ru": "It needs to establish which park received the most complaints.",
+            "en": "It needs to establish which park received the most complaints."
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Меньше жалоб не означает, что люди снова ходят в парк. Те, кто перестал приходить, могут просто молчать.",
+        "en": "A fall in complaints does not reveal whether people who stopped visiting have since returned."
+      }
+    },
+    {
+      "id": "b2-7",
+      "dimension": "b2",
+      "language": "en",
+      "text": {
+        "ru": "What was the main flaw in the original survey?",
+        "en": "What was the main flaw in the original survey?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/b2.mp3",
+        "transcript": "We used to survey only people who finished our online workshops. The ratings were excellent, and for a while we took that as evidence that the workshops were working. Then we contacted some of the people who had stopped halfway. Several had wanted to continue but couldn’t attend a live session at the time we offered it. We’ll keep the live sessions, because a chance to ask questions matters. We’re also going to record a short version of each one. The point is to make the essential material available to people who can’t join us at a particular hour."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "It asked about live sessions too often.",
+            "en": "It asked about live sessions too often."
+          }
+        },
+        {
+          "text": {
+            "ru": "It used a scale that made high ratings hard to interpret.",
+            "en": "It used a scale that made high ratings hard to interpret."
+          }
+        },
+        {
+          "text": {
+            "ru": "It left out people who had not completed the workshops.",
+            "en": "It left out people who had not completed the workshops."
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "It asked participants to rate workshops before they began.",
+            "en": "It asked participants to rate workshops before they began."
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Опрос охватывал только тех, кто дошёл до конца. Опыт участников, которые выбыли, не учитывался.",
+        "en": "Only people who finished were surveyed, so the feedback excluded anyone who dropped out."
+      }
+    },
+    {
+      "id": "b2-8",
+      "dimension": "b2",
+      "language": "en",
+      "text": {
+        "ru": "What is the main reason for adding recordings?",
+        "en": "What is the main reason for adding recordings?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/b2.mp3",
+        "transcript": "We used to survey only people who finished our online workshops. The ratings were excellent, and for a while we took that as evidence that the workshops were working. Then we contacted some of the people who had stopped halfway. Several had wanted to continue but couldn’t attend a live session at the time we offered it. We’ll keep the live sessions, because a chance to ask questions matters. We’re also going to record a short version of each one. The point is to make the essential material available to people who can’t join us at a particular hour."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "To stop offering live sessions altogether",
+            "en": "To stop offering live sessions altogether"
+          }
+        },
+        {
+          "text": {
+            "ru": "To give the organisers material for their next survey",
+            "en": "To give the organisers material for their next survey"
+          }
+        },
+        {
+          "text": {
+            "ru": "To make workshops longer without changing the timetable",
+            "en": "To make workshops longer without changing the timetable"
+          }
+        },
+        {
+          "text": {
+            "ru": "To give people access to key content when they cannot attend live",
+            "en": "To give people access to key content when they cannot attend live"
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Записи дадут доступ к основному материалу тем, кому неудобно время прямого эфира.",
+        "en": "The recordings will make essential material available to people who cannot attend at the scheduled time."
+      }
+    },
+    {
+      "id": "c1-1",
+      "dimension": "c1",
+      "language": "en",
+      "text": {
+        "ru": "Not until the second audit ___ how much data the company had lost.",
+        "en": "Not until the second audit ___ how much data the company had lost."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "the auditors realised",
+            "en": "the auditors realised"
+          }
+        },
+        {
+          "text": {
+            "ru": "did the auditors realise",
+            "en": "did the auditors realise"
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "the auditors had realised",
+            "en": "the auditors had realised"
+          }
+        },
+        {
+          "text": {
+            "ru": "had the auditors been realising",
+            "en": "had the auditors been realising"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Когда Not until вынесено в начало, в главной части нужна инверсия. Past Simple образуется как did + подлежащее + начальная форма глагола.",
+        "en": "Fronted Not until triggers inversion in the main clause. Did goes before the subject and takes the bare infinitive realise."
+      }
+    },
+    {
+      "id": "c1-2",
+      "dimension": "c1",
+      "language": "en",
+      "text": {
+        "ru": "___ the trial to be extended, the additional costs would have to be approved first.",
+        "en": "___ the trial to be extended, the additional costs would have to be approved first."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "Were",
+            "en": "Were"
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "Had",
+            "en": "Had"
+          }
+        },
+        {
+          "text": {
+            "ru": "Should have",
+            "en": "Should have"
+          }
+        },
+        {
+          "text": {
+            "ru": "Would",
+            "en": "Would"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Were the trial to be extended — формальный вариант If the trial were to be extended.",
+        "en": "Were the trial to be extended is a formal equivalent of If the trial were to be extended."
+      }
+    },
+    {
+      "id": "c1-3",
+      "dimension": "c1",
+      "language": "en",
+      "text": {
+        "ru": "The report stopped short of naming the contractor, but its criticism was ___ enough for everyone to know who was meant.",
+        "en": "The report stopped short of naming the contractor, but its criticism was ___ enough for everyone to know who was meant."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "diffuse",
+            "en": "diffuse"
+          }
+        },
+        {
+          "text": {
+            "ru": "elusive",
+            "en": "elusive"
+          }
+        },
+        {
+          "text": {
+            "ru": "pointed",
+            "en": "pointed"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "tentative",
+            "en": "tentative"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Pointed criticism — явно направленная, резкая критика. Критика была достаточно конкретной, чтобы адресата узнали без имени.",
+        "en": "Pointed criticism is sharp and clearly directed. The target was identifiable even without being named."
+      }
+    },
+    {
+      "id": "c1-4",
+      "dimension": "c1",
+      "language": "en",
+      "text": {
+        "ru": "The apparent consensus began to ___ once the proposal was translated into specific commitments.",
+        "en": "The apparent consensus began to ___ once the proposal was translated into specific commitments."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "consolidate",
+            "en": "consolidate"
+          }
+        },
+        {
+          "text": {
+            "ru": "prevail",
+            "en": "prevail"
+          }
+        },
+        {
+          "text": {
+            "ru": "materialise",
+            "en": "materialise"
+          }
+        },
+        {
+          "text": {
+            "ru": "unravel",
+            "en": "unravel"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Unravel здесь означает «начать распадаться». Конкретные обязательства вскрыли разногласия.",
+        "en": "Unravel here means fall apart. Specific commitments exposed disagreement beneath the apparent consensus."
+      }
+    },
+    {
+      "id": "c1-5",
+      "dimension": "c1",
+      "language": "en",
+      "text": {
+        "ru": "What distinction does the writer draw?",
+        "en": "What distinction does the writer draw?"
+      },
+      "passage": "A museum described a new exhibition as an exercise in giving up authority. Visitors could write their own labels for objects, and a selection would be displayed alongside the official ones. The invitation was genuine, but so was the selection process. Staff chose which labels appeared, decided how much space each received, and could withdraw them at any time. It would be unfair to dismiss the experiment as mere window dressing. Some of the labels pointed out omissions that curators subsequently corrected. Still, the exhibition illustrated how institutions can become more responsive without transferring the power to decide what counts as a response. Its achievement was to make that distinction visible, perhaps more clearly than its organisers intended.",
+      "options": [
+        {
+          "text": {
+            "ru": "Between professional labels and labels written by schoolchildren",
+            "en": "Between professional labels and labels written by schoolchildren"
+          }
+        },
+        {
+          "text": {
+            "ru": "Between publicly correcting a mistake and privately admitting one",
+            "en": "Between publicly correcting a mistake and privately admitting one"
+          }
+        },
+        {
+          "text": {
+            "ru": "Between a genuine willingness to listen and a transfer of decision-making power",
+            "en": "Between a genuine willingness to listen and a transfer of decision-making power"
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "Between responding quickly and responding accurately",
+            "en": "Between responding quickly and responding accurately"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Музей стал внимательнее к посетителям, но сохранил контроль над тем, какие отзывы публикуются.",
+        "en": "The museum became more responsive while retaining control over which contributions were displayed."
+      }
+    },
+    {
+      "id": "c1-6",
+      "dimension": "c1",
+      "language": "en",
+      "text": {
+        "ru": "What does the final sentence suggest about the organisers?",
+        "en": "What does the final sentence suggest about the organisers?"
+      },
+      "passage": "A museum described a new exhibition as an exercise in giving up authority. Visitors could write their own labels for objects, and a selection would be displayed alongside the official ones. The invitation was genuine, but so was the selection process. Staff chose which labels appeared, decided how much space each received, and could withdraw them at any time. It would be unfair to dismiss the experiment as mere window dressing. Some of the labels pointed out omissions that curators subsequently corrected. Still, the exhibition illustrated how institutions can become more responsive without transferring the power to decide what counts as a response. Its achievement was to make that distinction visible, perhaps more clearly than its organisers intended.",
+      "options": [
+        {
+          "text": {
+            "ru": "They may have revealed the limits of their own experiment without meaning to.",
+            "en": "They may have revealed the limits of their own experiment without meaning to."
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "They deliberately staged the exhibition to ridicule visitor feedback.",
+            "en": "They deliberately staged the exhibition to ridicule visitor feedback."
+          }
+        },
+        {
+          "text": {
+            "ru": "They believed the exhibition had transferred all editorial power to visitors.",
+            "en": "They believed the exhibition had transferred all editorial power to visitors."
+          }
+        },
+        {
+          "text": {
+            "ru": "They understood their visitors less well after the exhibition.",
+            "en": "They understood their visitors less well after the exhibition."
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Perhaps more clearly than its organisers intended подразумевает, что выставка могла невольно показать пределы передачи полномочий.",
+        "en": "Perhaps more clearly than its organisers intended implies the exhibition may inadvertently have exposed its own limits."
+      }
+    },
+    {
+      "id": "c1-7",
+      "dimension": "c1",
+      "language": "en",
+      "text": {
+        "ru": "What worries the speaker most about publishing the budget early?",
+        "en": "What worries the speaker most about publishing the budget early?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/c1.mp3",
+        "transcript": "We’re thinking of publishing the draft budget while there’s still time to change it. That sounds like an obvious improvement, and in some ways it is. But I’ve seen consultations where a document was released early, and then the people with enough time and expertise to read every line were treated as if they spoke for everyone. My reservation isn’t about sharing the numbers. It’s about what we count as a public response. I’d publish the draft, along with a short guide to the real choices, and take that guide to groups that rarely come to our meetings."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "The document could include numbers that later prove incorrect.",
+            "en": "The document could include numbers that later prove incorrect."
+          }
+        },
+        {
+          "text": {
+            "ru": "The budget might become impossible to change.",
+            "en": "The budget might become impossible to change."
+          }
+        },
+        {
+          "text": {
+            "ru": "A guide could oversimplify the financial details.",
+            "en": "A guide could oversimplify the financial details."
+          }
+        },
+        {
+          "text": {
+            "ru": "Feedback from a narrow group could be mistaken for public opinion.",
+            "en": "Feedback from a narrow group could be mistaken for public opinion."
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Говорящий опасается принять мнения людей, у которых есть время и знания для чтения бюджета, за позицию всех жителей.",
+        "en": "The speaker worries that people with the time and expertise to read the budget will be taken to speak for everyone."
+      }
+    },
+    {
+      "id": "c1-8",
+      "dimension": "c1",
+      "language": "en",
+      "text": {
+        "ru": "How does the speaker propose addressing that concern?",
+        "en": "How does the speaker propose addressing that concern?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/c1.mp3",
+        "transcript": "We’re thinking of publishing the draft budget while there’s still time to change it. That sounds like an obvious improvement, and in some ways it is. But I’ve seen consultations where a document was released early, and then the people with enough time and expertise to read every line were treated as if they spoke for everyone. My reservation isn’t about sharing the numbers. It’s about what we count as a public response. I’d publish the draft, along with a short guide to the real choices, and take that guide to groups that rarely come to our meetings."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "By releasing the draft only to experienced readers",
+            "en": "By releasing the draft only to experienced readers"
+          }
+        },
+        {
+          "text": {
+            "ru": "By explaining the main choices and approaching groups that seldom attend",
+            "en": "By explaining the main choices and approaching groups that seldom attend"
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "By asking regular attendees to vote on behalf of quieter groups",
+            "en": "By asking regular attendees to vote on behalf of quieter groups"
+          }
+        },
+        {
+          "text": {
+            "ru": "By replacing the budget with a summary after decisions have been made",
+            "en": "By replacing the budget with a summary after decisions have been made"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Говорящий предлагает краткий путеводитель по решениям и активное обращение к тем, кто редко бывает на собраниях.",
+        "en": "The speaker suggests a guide to the real choices and taking it directly to groups that rarely attend meetings."
+      }
+    },
+    {
+      "id": "c2-1",
+      "dimension": "c2",
+      "language": "en",
+      "text": {
+        "ru": "“Such reservations as the reviewers expressed had little bearing on the final decision.” What does the sentence say about the reviewers’ reservations?",
+        "en": "“Such reservations as the reviewers expressed had little bearing on the final decision.” What does the sentence say about the reviewers’ reservations?"
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "The reservations they expressed had little effect.",
+            "en": "The reservations they expressed had little effect."
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "They held back the reservations that would have had the most effect.",
+            "en": "They held back the reservations that would have had the most effect."
+          }
+        },
+        {
+          "text": {
+            "ru": "They expressed only reservations likely to influence the final decision.",
+            "en": "They expressed only reservations likely to influence the final decision."
+          }
+        },
+        {
+          "text": {
+            "ru": "They expressed no reservations at all.",
+            "en": "They expressed no reservations at all."
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Such reservations as the reviewers expressed означает «те оговорки, которые высказали рецензенты». Оборот had little bearing показывает, что оговорки прозвучали и почти не повлияли на решение.",
+        "en": "Such reservations as the reviewers expressed means the reservations they actually voiced. Had little bearing means those reservations had little influence."
+      }
+    },
+    {
+      "id": "c2-2",
+      "dimension": "c2",
+      "language": "en",
+      "text": {
+        "ru": "In “The report does not imply that every discrepancy was deliberate”, what exactly is being denied?",
+        "en": "In “The report does not imply that every discrepancy was deliberate”, what exactly is being denied?"
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "The report concludes that none of the discrepancies was deliberate.",
+            "en": "The report concludes that none of the discrepancies was deliberate."
+          }
+        },
+        {
+          "text": {
+            "ru": "The report establishes that some discrepancies were accidental.",
+            "en": "The report establishes that some discrepancies were accidental."
+          }
+        },
+        {
+          "text": {
+            "ru": "The report rules out the possibility that all the discrepancies were deliberate.",
+            "en": "The report rules out the possibility that all the discrepancies were deliberate."
+          }
+        },
+        {
+          "text": {
+            "ru": "The report makes no such implication about all the discrepancies.",
+            "en": "The report makes no such implication about all the discrepancies."
+          },
+          "correct": true,
+          "scores": {
+            "grammar": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Отрицание относится к imply. Фраза отрицает лишь вывод о том, что все расхождения преднамеренны, и оставляет саму возможность открытой.",
+        "en": "The negation applies to imply. The report does not imply that all were deliberate, but that wording leaves the possibility open."
+      }
+    },
+    {
+      "id": "c2-3",
+      "dimension": "c2",
+      "language": "en",
+      "text": {
+        "ru": "She thanked him for his intervention. The wording was formally courteous, although its conspicuously exact repetition made it sound distinctly ___.",
+        "en": "She thanked him for his intervention. The wording was formally courteous, although its conspicuously exact repetition made it sound distinctly ___."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "guileless",
+            "en": "guileless"
+          }
+        },
+        {
+          "text": {
+            "ru": "deferential",
+            "en": "deferential"
+          }
+        },
+        {
+          "text": {
+            "ru": "barbed",
+            "en": "barbed"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "conciliatory",
+            "en": "conciliatory"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Barbed — с колкостью, скрытым выпадом. Избыточно точный повтор превращает формальную любезность в косвенную насмешку.",
+        "en": "Barbed means containing a concealed sting. The conspicuously exact repetition makes the courtesy sound pointed."
+      }
+    },
+    {
+      "id": "c2-4",
+      "dimension": "c2",
+      "language": "en",
+      "text": {
+        "ru": "The minister’s admission was carefully ___. It acknowledged errors in the forecast while leaving the underlying policy beyond the scope of the inquiry.",
+        "en": "The minister’s admission was carefully ___. It acknowledged errors in the forecast while leaving the underlying policy beyond the scope of the inquiry."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "unqualified",
+            "en": "unqualified"
+          }
+        },
+        {
+          "text": {
+            "ru": "circumscribed",
+            "en": "circumscribed"
+          },
+          "correct": true,
+          "scores": {
+            "vocabulary": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "fortuitous",
+            "en": "fortuitous"
+          }
+        },
+        {
+          "text": {
+            "ru": "unwitting",
+            "en": "unwitting"
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Circumscribed означает «ограниченный определёнными рамками». Министр признал ошибки прогноза, не затронув саму политику.",
+        "en": "Circumscribed means confined within limits. The admission covered mistakes in the forecast while keeping the policy outside the inquiry."
+      }
+    },
+    {
+      "id": "c2-5",
+      "dimension": "c2",
+      "language": "en",
+      "text": {
+        "ru": "What does the reviewer find persuasive about the book’s account of survival?",
+        "en": "What does the reviewer find persuasive about the book’s account of survival?"
+      },
+      "passage": "In the introduction to his history of a demolished railway, the author claims that a line survives in the habits it leaves behind. Shopkeepers still set their clocks to a delivery that arrived just after the morning train. A path through an allotment follows the old embankment, although most people who use it have never seen a rail there. The examples might have become a sentimental inventory of things that stubbornly refuse to disappear. What saves the book from that fate is the author’s attention to discontinuity. A clock checked each morning does not conserve the timetable as such. It conserves a locally useful fragment of it, often detached from the reason it once mattered. The railway has a presence in this account precisely because it has ceased to be the organising fact of those practices.",
+      "options": [
+        {
+          "text": {
+            "ru": "It shows how local practices can carry traces of the railway after taking on a life of their own.",
+            "en": "It shows how local practices can carry traces of the railway after taking on a life of their own."
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "It demonstrates that older habits preserve their original meaning with surprising accuracy.",
+            "en": "It demonstrates that older habits preserve their original meaning with surprising accuracy."
+          }
+        },
+        {
+          "text": {
+            "ru": "It argues that later uses of the railway should count as deliberate acts of remembrance.",
+            "en": "It argues that later uses of the railway should count as deliberate acts of remembrance."
+          }
+        },
+        {
+          "text": {
+            "ru": "It establishes that the railway still determines the daily routines described.",
+            "en": "It establishes that the railway still determines the daily routines described."
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Следы прошлого сохранились в полезных действиях, которые теперь существуют независимо от железной дороги и прежнего расписания.",
+        "en": "Useful fragments persist in practices that now function independently of the railway and its timetable."
+      }
+    },
+    {
+      "id": "c2-6",
+      "dimension": "c2",
+      "language": "en",
+      "text": {
+        "ru": "What is the role of the phrase “a sentimental inventory” in the review?",
+        "en": "What is the role of the phrase “a sentimental inventory” in the review?"
+      },
+      "passage": "In the introduction to his history of a demolished railway, the author claims that a line survives in the habits it leaves behind. Shopkeepers still set their clocks to a delivery that arrived just after the morning train. A path through an allotment follows the old embankment, although most people who use it have never seen a rail there. The examples might have become a sentimental inventory of things that stubbornly refuse to disappear. What saves the book from that fate is the author’s attention to discontinuity. A clock checked each morning does not conserve the timetable as such. It conserves a locally useful fragment of it, often detached from the reason it once mattered. The railway has a presence in this account precisely because it has ceased to be the organising fact of those practices.",
+      "options": [
+        {
+          "text": {
+            "ru": "It identifies a genre the author claims to have invented.",
+            "en": "It identifies a genre the author claims to have invented."
+          }
+        },
+        {
+          "text": {
+            "ru": "It expresses the reviewer’s final verdict on the book.",
+            "en": "It expresses the reviewer’s final verdict on the book."
+          }
+        },
+        {
+          "text": {
+            "ru": "It sketches a weakness the book could have had but avoids.",
+            "en": "It sketches a weakness the book could have had but avoids."
+          },
+          "correct": true,
+          "scores": {
+            "reading": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "It describes the only part of the book the reviewer finds convincing.",
+            "en": "It describes the only part of the book the reviewer finds convincing."
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Обороты might have become и what saves the book показывают, что речь идёт о возможном, но избегнутом недостатке.",
+        "en": "Might have become and what saves the book identify a potential weakness the book avoids."
+      }
+    },
+    {
+      "id": "c2-7",
+      "dimension": "c2",
+      "language": "en",
+      "text": {
+        "ru": "Why does the speaker now see the two proposals as compatible?",
+        "en": "Why does the speaker now see the two proposals as compatible?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/c2.mp3",
+        "transcript": "A colleague once proposed that we stop calling workshop attendance a measure of engagement. I agreed, rather too quickly. Then she suggested we retain the attendance figures in the report. That seemed inconsistent until she explained what she was trying to protect. A headcount can tell us whose absence merits a question. It can’t tell us whether the people who came had a say. Scrapping the figure would have left us free to speak glowingly about participation without having to say who had actually been in the room. Her objection was to the authority we’d given the number, and keeping it was one way of making that objection harder to sidestep."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "The colleague objected only to the phrasing of the headings in the report.",
+            "en": "The colleague objected only to the phrasing of the headings in the report."
+          }
+        },
+        {
+          "text": {
+            "ru": "Attendance can supply useful evidence about who was present without settling who had influence.",
+            "en": "Attendance can supply useful evidence about who was present without settling who had influence."
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        },
+        {
+          "text": {
+            "ru": "The colleague eventually agreed that attendance was an adequate measure of engagement.",
+            "en": "The colleague eventually agreed that attendance was an adequate measure of engagement."
+          }
+        },
+        {
+          "text": {
+            "ru": "A headcount can establish engagement once everyone’s reason for attending is known.",
+            "en": "A headcount can establish engagement once everyone’s reason for attending is known."
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Число присутствовавших полезно для вопросов о том, кто пришёл. Оно не отвечает на вопрос, кто мог повлиять на обсуждение.",
+        "en": "The headcount can prompt useful questions about who was present but cannot establish who had a real say."
+      }
+    },
+    {
+      "id": "c2-8",
+      "dimension": "c2",
+      "language": "en",
+      "text": {
+        "ru": "What would discarding the figures have made possible, in the speaker’s view?",
+        "en": "What would discarding the figures have made possible, in the speaker’s view?"
+      },
+      "audio": {
+        "src": "/audio/english-placement/c2.mp3",
+        "transcript": "A colleague once proposed that we stop calling workshop attendance a measure of engagement. I agreed, rather too quickly. Then she suggested we retain the attendance figures in the report. That seemed inconsistent until she explained what she was trying to protect. A headcount can tell us whose absence merits a question. It can’t tell us whether the people who came had a say. Scrapping the figure would have left us free to speak glowingly about participation without having to say who had actually been in the room. Her objection was to the authority we’d given the number, and keeping it was one way of making that objection harder to sidestep."
+      },
+      "options": [
+        {
+          "text": {
+            "ru": "A more reliable comparison between workshops",
+            "en": "A more reliable comparison between workshops"
+          }
+        },
+        {
+          "text": {
+            "ru": "A wider range of people attending future workshops",
+            "en": "A wider range of people attending future workshops"
+          }
+        },
+        {
+          "text": {
+            "ru": "An account of participation based more closely on what attendees said",
+            "en": "An account of participation based more closely on what attendees said"
+          }
+        },
+        {
+          "text": {
+            "ru": "Favourable claims about participation that were harder to scrutinise",
+            "en": "Favourable claims about participation that were harder to scrutinise"
+          },
+          "correct": true,
+          "scores": {
+            "listening": 1
+          }
+        }
+      ],
+      "explanation": {
+        "ru": "Speak glowingly without having to say who had actually been in the room подразумевает похвалу, которую сложнее проверить.",
+        "en": "Speaking glowingly without saying who was in the room would make favourable claims about participation harder to scrutinise."
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "insufficient",
+      "title": {
+        "ru": "Недостаточно ответов",
+        "en": "Not enough answers"
+      },
+      "emoji": "📚",
+      "profile": {},
+      "summary": [
+        {
+          "ru": "Для оценки нужно ответить хотя бы на шесть заданий базового блока.",
+          "en": "Answer at least six questions in the foundation block to get an estimate."
+        }
+      ],
+      "detailed": {
+        "ru": "При повторной попытке начните с первых восьми вопросов. Если аудио не воспроизводится, проверьте звук перед тестом.",
+        "en": "On your next attempt, start with the first eight questions. If a recording does not play, check your audio before taking the test."
+      }
+    },
+    {
+      "id": "below-a1",
+      "title": {
+        "ru": "Ниже A1",
+        "en": "Below A1"
+      },
+      "emoji": "📚",
+      "profile": {},
+      "summary": [
+        {
+          "ru": "По результатам этой попытки для оценки A1 пока не хватило верных ответов.",
+          "en": "This attempt did not provide enough correct answers for an A1 estimate."
+        }
+      ],
+      "detailed": {
+        "ru": "Начните с коротких бытовых фраз. Попробуйте понять, где и когда назначена встреча, а затем составить похожее сообщение самостоятельно.",
+        "en": "Start with short everyday phrases. Try to identify when and where a meeting is happening, then write a similar message of your own."
+      },
+      "growth": [
+        {
+          "ru": "Essential Grammar in Use: am/is/are, there is/are, простые вопросы.",
+          "en": "Essential Grammar in Use: am/is/are, there is/are and simple questions."
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "title": {
+        "ru": "A1 — начальный",
+        "en": "A1 — Beginner"
+      },
+      "emoji": "📚",
+      "profile": {},
+      "summary": [
+        {
+          "ru": "Результат соответствует базовым заданиям на знакомые фразы и явные детали в коротких сообщениях.",
+          "en": "Your result fits basic tasks on familiar phrases and explicit details in short messages."
+        }
+      ],
+      "detailed": {
+        "ru": "Для перехода к A2 потренируйтесь сравнивать время, место и условия в объявлениях. Слушайте короткие сообщения и записывайте два-три главных факта.",
+        "en": "To work towards A2, compare times, locations and conditions in notices. Listen to short messages and note two or three key facts."
+      },
+      "growth": [
+        {
+          "ru": "Essential Grammar in Use: Past Simple, частотные глаголы и have to.",
+          "en": "Essential Grammar in Use: past simple, common verbs and have to."
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "title": {
+        "ru": "A2 — базовый",
+        "en": "A2 — Elementary"
+      },
+      "emoji": "📚",
+      "profile": {},
+      "summary": [
+        {
+          "ru": "Результат соответствует заданиям на бытовые ситуации, инструкции и конкретные детали.",
+          "en": "Your result fits tasks on everyday situations, instructions and specific details."
+        }
+      ],
+      "detailed": {
+        "ru": "Для перехода к B1 пересказывайте короткие истории своими словами. Отделяйте причину события от его результата.",
+        "en": "To work towards B1, retell short stories in your own words. Separate a cause from its outcome."
+      },
+      "growth": [
+        {
+          "ru": "Essential Grammar in Use и English Vocabulary in Use: Elementary.",
+          "en": "Essential Grammar in Use and English Vocabulary in Use: Elementary."
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "title": {
+        "ru": "B1 — средний",
+        "en": "B1 — Intermediate"
+      },
+      "emoji": "📚",
+      "profile": {},
+      "summary": [
+        {
+          "ru": "Результат соответствует заданиям на основную мысль и простые выводы из знакомого контекста.",
+          "en": "Your result fits tasks on main ideas and straightforward inferences in familiar contexts."
+        }
+      ],
+      "detailed": {
+        "ru": "Для перехода к B2 читайте короткие статьи и проверяйте, каким местом в тексте подтверждается каждый вывод.",
+        "en": "To work towards B2, read short articles and identify the evidence in the text for each inference you make."
+      },
+      "growth": [
+        {
+          "ru": "English Grammar in Use: Present Perfect, условные конструкции. English Vocabulary in Use: Pre-intermediate and Intermediate.",
+          "en": "English Grammar in Use: present perfect and conditionals. English Vocabulary in Use: Pre-intermediate and Intermediate."
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "title": {
+        "ru": "B2 — выше среднего",
+        "en": "B2 — Upper intermediate"
+      },
+      "emoji": "📚",
+      "profile": {},
+      "summary": [
+        {
+          "ru": "Результат соответствует заданиям на аргументацию, перефразирование и частотные устойчивые сочетания.",
+          "en": "Your result fits tasks on reasoning, paraphrase and common collocations."
+        }
+      ],
+      "detailed": {
+        "ru": "Для перехода к C1 замечайте, где автор оговаривает пределы своего утверждения, на какие данные ссылается и какую альтернативу считает убедительной.",
+        "en": "To work towards C1, notice when a writer qualifies a claim, what evidence they cite and which alternative they find convincing."
+      },
+      "growth": [
+        {
+          "ru": "English Vocabulary in Use: Upper-Intermediate. Разберите ошибки в модальных выводах и условных предложениях.",
+          "en": "English Vocabulary in Use: Upper-Intermediate. Review errors in modal deductions and conditionals."
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "title": {
+        "ru": "C1 — продвинутый",
+        "en": "C1 — Advanced"
+      },
+      "emoji": "📚",
+      "profile": {},
+      "summary": [
+        {
+          "ru": "Результат соответствует заданиям на позицию автора, скрытые оговорки и сложные конструкции.",
+          "en": "Your result fits tasks on stance, implicit qualifications and complex structures."
+        }
+      ],
+      "detailed": {
+        "ru": "Потренируйтесь передавать степень уверенности автора при пересказе. Сравните, как меняется смысл утверждения при перестановке отрицания или замене ключевого слова.",
+        "en": "Practise keeping the writer’s degree of certainty when paraphrasing. Compare how moving a negative or replacing a key word changes the meaning."
+      },
+      "growth": [
+        {
+          "ru": "Advanced Grammar in Use и English Vocabulary in Use: Advanced.",
+          "en": "Advanced Grammar in Use and English Vocabulary in Use: Advanced."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": {
+        "ru": "C2 — верхний диапазон теста",
+        "en": "C2 — Top of this test’s range"
+      },
+      "emoji": "📚",
+      "profile": {},
+      "summary": [
+        {
+          "ru": "Вы набрали достаточно баллов в самом сложном блоке, где проверяются оттенки смысла и неявные выводы.",
+          "en": "You scored above the threshold in the hardest block, which tests shades of meaning and implicit inferences."
+        }
+      ],
+      "detailed": {
+        "ru": "Для более точной оценки попробуйте письменное и устное задания с обратной связью преподавателя. Подойдут, например, критический обзор двух источников и обсуждение их аргументов.",
+        "en": "For a fuller estimate, try assessed writing and speaking tasks with teacher feedback. For example, write a critical review of two sources and discuss their arguments."
+      },
+      "growth": [
+        {
+          "ru": "Advanced Grammar in Use: сложные конструкции, сфера действия отрицания и связь частей текста.",
+          "en": "Advanced Grammar in Use: complex structures, the scope of negation and links across a text."
+        }
+      ]
+    }
+  ],
+  "scoringNotes": {
+    "ru": "Один верный ответ даёт один балл за навык и за блок сложности. Пропуски не дают баллов. Для оценки нужно ответить хотя бы на 6 из 8 заданий A1. Сайт показывает самый высокий уровень, на котором набрано не менее 6 из 8, при условии что в каждом предыдущем блоке есть не менее 5 из 8. Если ни один блок не подходит, результат будет «ниже A1». Баллы по навыкам из 12 показывают, какие задания дались легче в этой попытке.",
+    "en": "Each correct answer earns one point in its skill and one in its difficulty block. Skips earn zero. A level estimate requires at least 6 responses in the 8-item A1 block. The test reports the highest block with at least 6 correct out of 8, provided all earlier blocks have at least 5 correct out of 8. If no block qualifies, the estimate is below A1. Skill scores out of 12 show which tasks were easier for you on this attempt."
+  }
+}

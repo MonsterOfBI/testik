@@ -158,7 +158,15 @@ export function deriveResult(
   });
 
   let outcomeId: string | undefined;
-  if (test.outcomes?.length) {
+  if (test.placement) {
+    const { levels, targetMinimum, foundationMinimum, belowRange } = test.placement;
+    outcomeId = belowRange;
+    for (const level of levels) {
+      const correct = raws[level] ?? 0;
+      if (correct < foundationMinimum) break;
+      if (correct >= targetMinimum) outcomeId = level;
+    }
+  } else if (test.outcomes?.length) {
     const byId = Object.fromEntries(dims.map((d) => [d.id, d.norm]));
     let best = Infinity;
     for (const o of test.outcomes) {
@@ -178,9 +186,9 @@ export function deriveResult(
 
   if (test.kind === "cognitive") {
     res.total = test.questions.length;
-    res.correct = Object.values(raws).length
-      ? raws.total ?? raws.g ?? Object.values(raws).reduce((a, b) => a + b, 0)
-      : 0;
+    res.correct = test.placement
+      ? test.placement.levels.reduce((sum, level) => sum + (raws[level] ?? 0), 0)
+      : raws.total ?? raws.g ?? Object.values(raws).reduce((a, b) => a + b, 0);
     const gDim = test.dimensions.find((d) => d.id === "total" || d.id === "g");
     const gRes = gDim && dims.find((d) => d.id === gDim.id);
     if (test.id === "iq" && gDim?.norms && gRes) {
@@ -193,6 +201,13 @@ export function deriveResult(
 
 export function scoreTest(test: TestDef, answers: Answers): TestResult {
   const res = deriveResult(test, rawScores(test, answers), { at: Date.now() });
+  if (test.placement) {
+    const { levels, minimumFoundationAnswers, insufficient } = test.placement;
+    const answered = test.questions.filter(
+      (q) => q.dimension === levels[0] && q.options?.[answers[q.id]] !== undefined,
+    ).length;
+    if (answered < minimumFoundationAnswers) res.outcomeId = insufficient;
+  }
   const flags: string[] = [];
   for (const q of test.questions) {
     // eslint-disable-next-line @typescript-eslint/no-explicit-any

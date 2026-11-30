@@ -27,13 +27,14 @@ const ru = {
   cat: {
     personality: "Личность",
     cognitive: "Интеллект и мозг",
+    languages: "Языки",
     "mental-health": "Психическое здоровье",
     wellbeing: "Самочувствие",
     relationships: "Отношения",
     career: "Карьера",
     fun: "Ради смеха",
   } as Record<Category, string>,
-  serious: { scientific: "Научный", screening: "Скрининг", fun: "Развлекательный" },
+  serious: { scientific: "Научный", screening: "Скрининг", educational: "Учебный", fun: "Развлекательный" },
   test: {
     start: "Начать тест",
     resume: "Продолжить с вопроса",
@@ -165,13 +166,14 @@ const en: Dict = {
   cat: {
     personality: "Personality",
     cognitive: "Mind & IQ",
+    languages: "Languages",
     "mental-health": "Mental health",
     wellbeing: "Wellbeing",
     relationships: "Relationships",
     career: "Career",
     fun: "Just for fun",
   },
-  serious: { scientific: "Scientific", screening: "Screening", fun: "For fun" },
+  serious: { scientific: "Scientific", screening: "Screening", educational: "Educational", fun: "For fun" },
   test: {
     start: "Start the test",
     resume: "Resume from question",

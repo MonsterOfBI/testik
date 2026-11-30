@@ -7,12 +7,13 @@ import { motion } from "motion/react";
 import type { Answers, Dimension, Locale, TestDef, TestMeta, TestResult } from "@/lib/types";
 import type { Dict } from "@/i18n/dict";
 import { fmt } from "@/i18n/dict";
-import { decodeResult } from "@/lib/scoring";
+import { decodeResult, rangeFor } from "@/lib/scoring";
 import { md } from "@/lib/md";
 import { Aura, auraFromScores } from "@/components/ui/Aura";
 import { Disclosure, Md } from "@/components/ui/Disclosure";
 import { MethodPanel } from "@/components/runner/MethodPanel";
 import { Visual } from "@/components/runner/Visual";
+import { QuestionContext } from "@/components/runner/QuestionContext";
 import { CAT_GRADIENT, PALETTE } from "@/lib/ui";
 import { Gauge, NormCurve, Radar, ScaleBar } from "./Charts";
 import { ShareBar } from "./ShareBar";
@@ -85,7 +86,8 @@ export function ResultView({
   if (!result) return <p className="py-24 text-center text-muted">404</p>;
 
   const facetIds = new Set(test.dimensions.flatMap((d) => d.facets ?? []));
-  const mainDims = test.dimensions.filter((d) => !facetIds.has(d.id));
+  const placementLevels = test.placement?.levels;
+  const mainDims = test.dimensions.filter((d) => !facetIds.has(d.id) && !placementLevels?.includes(d.id));
   const byId = Object.fromEntries(result.dims.map((d) => [d.id, d]));
   const fById = friend ? Object.fromEntries(friend.dims.map((d) => [d.id, d])) : null;
   const outcome = test.outcomes?.find((o) => o.id === result.outcomeId);
@@ -133,7 +135,7 @@ export function ResultView({
           <motion.div initial={{ scale: 0.4, opacity: 0, rotate: -12 }} animate={{ scale: 1, opacity: 1, rotate: 0 }} transition={{ type: "spring", stiffness: 200, damping: 14, delay: 0.1 }} className="mt-5 text-7xl">
             {headEmoji}
           </motion.div>
-          {test.kind === "cognitive" ? (
+          {test.kind === "cognitive" && !test.placement ? (
             <h1 className="font-display mt-4 text-[clamp(2rem,6vw,3.6rem)] font-semibold leading-[1.02] tracking-[-0.03em]">
               {result.correct} <span className="text-muted">/ {result.total}</span>
             </h1>
@@ -155,6 +157,11 @@ export function ResultView({
                 {headSub && <span className="mt-3 block font-sans text-[0.42em] font-medium leading-snug tracking-normal text-ink-2">{headSub}</span>}
               </motion.h1>
             )
+          )}
+          {test.placement && (
+            <p className="mt-3 text-ink-2">
+              {lang === "ru" ? `Верных ответов: ${result.correct} из ${result.total}` : `Correct answers: ${result.correct} of ${result.total}`}
+            </p>
           )}
           {introText && !leadIn && <p className="mt-4 max-w-md text-[15px] text-ink-2 text-pretty">{introText}</p>}
           {localVersion && (
@@ -239,6 +246,24 @@ export function ResultView({
           </div>
         </div>
       </section>
+
+      {placementLevels && (
+        <section className="mt-10">
+          <h2 className="font-display text-xl font-medium">{lang === "ru" ? "Баллы по сложности" : "Scores by difficulty"}</h2>
+          <dl className="mt-4 grid grid-cols-3 gap-2 sm:grid-cols-6">
+            {placementLevels.map((level) => {
+              const dim = test.dimensions.find((d) => d.id === level);
+              if (!dim) return null;
+              return (
+                <div key={level} className="rounded-2xl border border-line bg-surface p-3 text-center">
+                  <dt className="font-medium">{dim.name[lang]}</dt>
+                  <dd className="text-sm tabular-nums text-ink-2">{byId[level]?.raw ?? 0} / {rangeFor(test, dim)[1]}</dd>
+                </div>
+              );
+            })}
+          </dl>
+        </section>
+      )}
 
       {/* ---------- outcome details ---------- */}
       {outcome && (
@@ -348,15 +373,16 @@ export function ResultView({
                 return (
                   <li key={q.id} className="rounded-2xl border border-line p-4">
                     <p className="font-medium">
-                      <span className={ok ? "text-[var(--ok)]" : "text-[var(--danger)]"}>{ok ? "✓" : "✗"}</span> {i + 1}. {q.text[lang]}
+                      <span className={ok ? "text-[var(--ok)]" : "text-[var(--danger)]"}>{ok ? "✓" : "✗"}</span> {i + 1}. <span lang={q.language}>{q.text[lang]}</span>
                     </p>
+                    <QuestionContext question={q} lang={lang} review />
                     {q.visual && (
                       <div className="mt-3 scale-90">
                         <Visual spec={q.visual} lang={lang} />
                       </div>
                     )}
                     <p className="mt-2 text-sm text-ink-2">
-                      {dict.result.yourAnswer}: {a !== undefined ? optionText(q.options?.[a], lang) : "—"} • {dict.result.rightAnswer}: {optionText(q.options?.[ci], lang)}
+                      {dict.result.yourAnswer}: <span lang={q.language}>{a !== undefined ? optionText(q.options?.[a], lang) : "—"}</span> • {dict.result.rightAnswer}: <span lang={q.language}>{optionText(q.options?.[ci], lang)}</span>
                     </p>
                     {q.explanation && <Md html={md(q.explanation[lang])} className="mt-2 !text-sm" />}
                   </li>

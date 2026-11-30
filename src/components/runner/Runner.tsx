@@ -8,6 +8,7 @@ import { fmt } from "@/i18n/dict";
 import { canSaveProgress, getProgress, saveProgress } from "@/lib/history";
 import { cx } from "@/lib/ui";
 import { Visual } from "./Visual";
+import { QuestionContext } from "./QuestionContext";
 
 const LETTERS = "ABCDEFGHIJ";
 
@@ -133,7 +134,7 @@ export function Runner({
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
       const t = e.target as HTMLElement | null;
-      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT|AUDIO)$/.test(t.tagName))) return;
       const n = parseInt(e.key, 10);
       if (n >= 1 && n <= choices.length) answer(choices[n - 1].value);
       else if (e.key === "ArrowLeft" || e.key === "Backspace") go(-1);
@@ -192,7 +193,8 @@ export function Runner({
           transition={{ duration: 0.26, ease: [0.16, 1, 0.3, 1] }}
           className="pt-8"
         >
-          <h2 className="font-display text-[clamp(1.35rem,3.6vw,2.1rem)] font-medium leading-[1.2] tracking-[-0.02em] text-balance">{q.text[lang]}</h2>
+          <h2 lang={q.language} className="font-display text-[clamp(1.35rem,3.6vw,2.1rem)] font-medium leading-[1.2] tracking-[-0.02em] text-balance">{q.text[lang]}</h2>
+          <QuestionContext question={q} lang={lang} />
           {q.visual && (
             <div className="mt-6">
               <Visual spec={q.visual} lang={lang} />
@@ -220,7 +222,7 @@ export function Runner({
                     >
                       {test.kind === "likert" ? i + 1 : LETTERS[i]}
                     </span>
-                    {c.visual ? <Visual spec={c.visual} small lang={lang} /> : <span className="text-[15.5px] leading-snug">{c.label}</span>}
+                    {c.visual ? <Visual spec={c.visual} small lang={lang} /> : <span lang={q.language} className="text-[15.5px] leading-snug">{c.label}</span>}
                   </button>
                 </motion.li>
               ))}

@@ -9,7 +9,7 @@ import { CAT_GRADIENT, cx } from "@/lib/ui";
 import { allProgress, latestByTest, useLocalData, type Progress } from "@/lib/history";
 import { fmt } from "@/i18n/dict";
 
-const CATS: (Category | "all")[] = ["all", "personality", "cognitive", "mental-health", "wellbeing", "relationships", "career", "fun"];
+const CATS: (Category | "all")[] = ["all", "personality", "cognitive", "languages", "mental-health", "wellbeing", "relationships", "career", "fun"];
 
 const norm = (s: string) => s.toLowerCase().replace(/ё/g, "е");
 
